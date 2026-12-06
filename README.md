@@ -1,97 +1,87 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Wellness_Calender
 
-# Getting Started
+A React Native project scaffold currently based on the standard React Native new-app screen.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+> **Current status:** Starter scaffold only. The repository does not yet implement wellness calendar features. This README intentionally describes the code that exists today rather than presenting planned functionality as completed.
 
-## Step 1: Start Metro
+## Current implementation
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+- React Native application entry point
+- Safe-area provider and insets
+- System color-scheme detection
+- Status bar configuration
+- React Native NewAppScreen placeholder
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## Tech stack
 
-```sh
-# Using npm
+- React Native 0.82.0
+- React 19.1.1
+- TypeScript
+- react-native-safe-area-context
+
+## Run locally
+
+### Requirements
+
+- Node.js 20 or later
+- React Native development environment
+- Android Studio / Android SDK for Android
+- Xcode and CocoaPods for iOS (macOS required)
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### iOS dependencies
+
+```bash
+cd ios
+pod install
+cd ..
+```
+
+### Start Metro
+
+```bash
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Build and run your app
+### Run Android
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
+```bash
 npm run android
-
-# OR using Yarn
-yarn android
 ```
 
-### iOS
+### Run iOS
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+### Run tests
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```bash
+npm test
+```
 
-## Step 3: Modify your app
+## Suggested next development steps
 
-Now that you have successfully run the app, let's make changes!
+To turn this scaffold into a wellness calendar application, define and implement the product requirements before listing features here. Potential areas to consider include:
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+- Calendar and agenda views
+- Wellness activity scheduling
+- Reminders and notification preferences
+- Local persistence and synchronization
+- Accessibility and responsive layouts
+- Unit and component tests
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+These are suggestions only; they are not implemented features.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## Author
 
-## Congratulations! :tada:
+**Prashant Padhariya**
 
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- GitHub: https://github.com/pp1137
+- LinkedIn: https://linkedin.com/in/prashant-p-a84100106
